@@ -1,6 +1,6 @@
 ### Welcome to the Xel wiki!
 
-Read about XelTween
+[Read about XelTween](https://github.com/RayeDev/Xel/wiki/XelTween)
 
 Read about XelMath
 
