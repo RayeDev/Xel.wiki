@@ -2,9 +2,9 @@
 
 [Read about XelTween](https://github.com/RayeDev/Xel/wiki/XelTween)
 
-Read about XelMath
+[Read about XelMath](https://github.com/RayeDev/Xel/wiki/XelMath)
 
-Read about XelSound
+[Read about XelSound](https://github.com/RayeDev/Xel/wiki/XelSound)
 
 Read about XelTimer
 
