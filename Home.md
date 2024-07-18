@@ -8,8 +8,4 @@
 
 Read about XelTimer
 
-Read about XelDebug
-
-Read about XelKitty
-
-Read about XelBloxStrap
+Read about XelStringUtil
